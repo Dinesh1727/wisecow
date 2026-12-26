@@ -1,0 +1,6 @@
+# TLS certificates and private keys
+tls.crt
+tls.key
+
+# Backup files
+wisecow-backup.sh
